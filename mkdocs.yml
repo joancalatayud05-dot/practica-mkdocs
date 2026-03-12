@@ -1,0 +1,7 @@
+site_name: Guía básica de Git y GitHub
+
+nav:
+  - Inicio: index.md
+  - Instalación de Git: instalacion.md
+  - Comandos básicos: comandos.md
+  - Repositorios remotos: repositorios.md
